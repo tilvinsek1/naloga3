@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 20px auto;
+    padding: 0 20px;
+    max-width: 900px;
+}
+
+nav {
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #1A5276;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    color: #1A5276;
+    border-bottom: 3px solid #1A5276;
+    padding-bottom: 10px;
+}
+
+.stavba {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-left: 6px solid #1A5276;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.stavba h2 {
+    color: #1A5276;
+    margin-top: 0;
+}
+
+.stavba img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.lokacija {
+    background-color: #eaf2f8;
+    padding: 10px;
+    border-left: 4px solid #1A5276;
+    margin: 10px 0;
+}
+
+.opis {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+.vir {
+    font-size: 0.9em;
+    color: #666;
+}
+
+strong {
+    color: #333;
+}
